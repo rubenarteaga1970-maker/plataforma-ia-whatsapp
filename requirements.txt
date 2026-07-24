@@ -5,3 +5,6 @@ redis
 requests
 langchain
 langgraph
+langchain-openai
+sqlalchemy
+psycopg2-binary
